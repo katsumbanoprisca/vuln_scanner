@@ -5,10 +5,10 @@ void main() {
   testWidgets('Vuln Scanner application starts correctly',
       (WidgetTester tester) async {
 
-    // Construire et lancer l'application
+    // Construire et démarrer l'application
     await tester.pumpWidget(const VulnScannerApp());
 
-    // Vérifier que l'application est bien démarrée
+    // Vérifier que l'application est correctement chargée
     expect(find.byType(VulnScannerApp), findsOneWidget);
   });
 }

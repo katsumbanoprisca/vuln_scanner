@@ -1,5 +1,4 @@
-/// Une signature = la "structure attendue" du dossier d'installation
-/// d'un logiciel vulnerable (liste de chemins relatifs).
+
 class Signature {
   final String id;
   final String softwareName;

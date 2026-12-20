@@ -1,7 +1,4 @@
--- ============================================================
---  Schema de la base de signatures (a executer dans Supabase :
---  SQL Editor > New query > coller > Run)
--- ============================================================
+
 create extension if not exists pgcrypto;
 
 create table if not exists public.signatures (

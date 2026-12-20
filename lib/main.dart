@@ -15,6 +15,7 @@ Future<void> main() async {
   if (SupabaseConfig.isConfigured) {
     await Supabase.initialize(
       url: SupabaseConfig.url,
+      // ignore: deprecated_member_use
       anonKey: SupabaseConfig.anonKey,
     );
   }
@@ -42,6 +43,7 @@ class VulnScannerApp extends StatelessWidget {
           useMaterial3: true,
         ),
         home: const HomePage(),
+        
       ),
     );
   }
